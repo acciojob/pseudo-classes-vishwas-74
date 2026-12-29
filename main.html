@@ -4,10 +4,63 @@
 
 <head>
 	<link rel="stylesheet" href="styles.css">
+	    <style>
+        /* Background Color */
+        :root {
+            background-color: rgb(135, 206, 235);
+        }
+
+        /* Article Paragraphs */
+        p:first-child {
+            color: white;
+            background-color: black;
+        }
+
+        p:nth-child(2) {
+            color: black;
+        }
+
+        p:last-child {
+            color: red;
+        }
+
+        /* Unordered List */
+        li {
+            background-color: gray;
+            width: 50%;
+            padding: 10px;
+        }
+
+        li:nth-child(odd) {
+            background-color: white;
+        }
+
+        li:first-child,
+        li:last-child {
+            font-size: 22px;
+        }
+
+        li:nth-last-child(3) {
+            background-color: pink;
+        }
+    </style>
 </head>
 
 <body>
 	<!-- the entire body must be written by student -->
+	 <article>
+        <p>This is the first paragraph.</p>
+        <p>This is the second paragraph.</p>
+        <p>This is the third paragraph.</p>
+    </article>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+        <li>Item 5</li>
+    </ul>
     <script type="text/javascript" src="./script.js">
 </script>
 
